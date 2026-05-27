@@ -18,7 +18,7 @@ A simple Java-based Bank Application System project that demonstrates basic bank
 
 - Java
 - JDBC
-- SQL
+- SQL Schema
 - Eclipse IDE
 - Object-Oriented Programming (OOP)
 
